@@ -1,0 +1,6 @@
+- name: Настройка проекта ЗнайКа
+  hosts: local
+  tasks:
+    - name: Проверка работы
+      ansible.builtin.debug:
+        msg: "ЗнайКа работает!"
