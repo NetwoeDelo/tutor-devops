@@ -1,4 +1,5 @@
 
+
 name: Tests
 
 on:
@@ -45,30 +46,6 @@ jobs:
 
       - name: Create database tables
         run: node src/initDb.js
-
-      - name: Run tests
-        run: npm test
-name: Tests
-
-on:
-  push:
-  pull_request:
-
-jobs:
-  test:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Download project
-        uses: actions/checkout@v4
-
-      - name: Install Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 24
-
-      - name: Install dependencies
-        run: npm install
 
       - name: Run tests
         run: npm test
